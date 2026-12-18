@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelGuide — Путешествуй со смыслом</title>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header>
+        <div class="container header-inner">
+            <div class="logo">TravelGuide.</div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#" class="active">Главная</a></li>
+                    <li><a href="#tours">Направления</a></li>
+                    <li><a href="#about">О гидах</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Мир ждет,<br>чтобы вы его открыли</h1>
+            <p>Авторские маршруты с лучшими локальными гидами. Без толп, без скриптов, только настоящие эмоции.</p>
+            <a href="#tours" class="btn">Выбрать путешествие</a>
+        </div>
+    </section>
+
+    <!-- ПРЕИМУЩЕСТВА -->
+    <section class="features-strip">
+        <div class="container">
+            <div class="features-mini-grid">
+                
+                <div class="feature-mini">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                        </svg>
+                    </div>
+                    <h4>Локальные гиды</h4>
+                    <p>Только проверенные эксперты, знающие секретные места вдали от туристических троп</p>
+                </div>
+
+                <div class="feature-mini">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V10z"></path>
+                            <path d="M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"></path>
+                            <path d="M8 21v-5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v5"></path>
+                            <path d="M8 10h8"></path>
+                            <path d="M8 18h8"></path>
+                        </svg>
+                    </div>
+                    <h4>Индивидуально</h4>
+                    <p>Маршрут строится под ваш ритм, интересы и уровень физической подготовки</p>
+                </div>
+
+                <div class="feature-mini">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                            <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+                        </svg>
+                    </div>
+                    <h4>Поддержка 24/7</h4>
+                    <p>Персональный менеджер на связи в любой точке мира в любое время суток</p>
+                </div>
+
+                <div class="feature-mini">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            <path d="M9 12l2 2 4-4"></path>
+                        </svg>
+                    </div>
+                    <h4>Безопасно</h4>
+                    <p>Полная страховка, проверенный транспорт и честные цены без скрытых доплат</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- КАТАЛОГ ТУРОВ -->
+    <section class="tours-section" id="tours">
+        <div class="container">
+            <div class="section-header">
+                <span>Популярные направления</span>
+                <h2>Куда отправимся?</h2>
+            </div>
+
+            <div class="tours-grid">
+                <article class="tour-card">
+                    <div class="tour-img">
+                        <img src="images/paris.jpg" alt="Париж">
+                        <span class="tour-tag">Европа</span>
+                    </div>
+                    <div style="padding: 0 5px;">
+                        <div class="tour-meta"><span>7 дней</span> <span>Группа до 6 чел</span></div>
+                        <h3 class="tour-title">Романтический Париж не для туристов</h3>
+                        <div class="tour-footer">
+                            <div class="tour-price">от 85 000 ₽</div>
+                            <a href="paris.html" class="tour-link">Подробнее</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tour-card">
+                    <div class="tour-img">
+                        <img src="images/bali.jpg" alt="Бали">
+                        <span class="tour-tag">Азия</span>
+                    </div>
+                    <div style="padding: 0 5px;">
+                        <div class="tour-meta"><span>10 дней</span> <span>Индивидуально</span></div>
+                        <h3 class="tour-title">Бали: джунгли, древние храмы и океан</h3>
+                        <div class="tour-footer">
+                            <div class="tour-price">от 120 000 ₽</div>
+                            <a href="bali.html" class="tour-link">Подробнее</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tour-card">
+                    <div class="tour-img">
+                        <img src="images/iceland.jpg" alt="Исландия">
+                        <span class="tour-tag">Север</span>
+                    </div>
+                    <div style="padding: 0 5px;">
+                        <div class="tour-meta"><span>5 дней</span> <span>Экстрим-тур</span></div>
+                        <h3 class="tour-title">Исландия: охота за северным сиянием</h3>
+                        <div class="tour-footer">
+                            <div class="tour-price">от 145 000 ₽</div>
+                            <a href="iceland.html" class="tour-link">Подробнее</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- О НАС -->
+    <section class="about-grid-section" id="about">
+        <div class="container about-grid">
+            <div class="about-text">
+                <span style="color:var(--accent); text-transform:uppercase; letter-spacing:3px; font-size:12px; font-weight:600; display:block; margin-bottom:15px;">Наша философия</span>
+                <h2>Мы не продаем туры.<br>Мы создаем воспоминания.</h2>
+                <p>
+                    TravelGuide родился из любви к настоящим путешествиям. Мы устали от автобусных экскурсий 
+                    и толп туристов у одних и тех же достопримечательностей. 
+                </p>
+                <p>
+                    Наша команда — это 40+ гидов в 25 странах, которые покажут вам мир таким, 
+                    каким его видят местные. Без спешки, без скриптов, только живые эмоции.
+                </p>
+                
+                <div class="stats-row">
+                    <div class="stat-item">
+                        <h4>12k+</h4>
+                        <span>Довольных клиентов</span>
+                    </div>
+                    <div class="stat-item">
+                        <h4>45</h4>
+                        <span>Стран мира</span>
+                    </div>
+                    <div class="stat-item">
+                        <h4>98%</h4>
+                        <span>Возвращаются снова</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-img">
+                <img src="images/about.jpg" alt="Путешественники">
+            </div>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo" style="margin-bottom:25px;">TravelGuide.</div>
+                    <p style="max-width: 300px;">Сервис персональных путешествий с лицензированными гидами. Открываем мир правильно с 2015 года.</p>
+                    <div class="socials">
+                        <a href="#">TG</a>
+                        <a href="#">VK</a>
+                        <a href="#">YT</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Навигация</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Главная</a></li>
+                        <li><a href="#tours">Направления</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#">Блог</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Помощь</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Условия бронирования</a></li>
+                        <li><a href="#">Политика конфиденциальности</a></li>
+                        <li><a href="#">Стать гидом</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <ul class="footer-links">
+                        <li>Москва, ул. Путешественников, 12</li>
+                        <li>+7 (999) 123-45-67</li>
+                        <li>hello@travelguide.ru</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <span>&copy; 2024 TravelGuide. Все права защищены.</span>
+                <span>Minimalist Design with CSS Grid</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
